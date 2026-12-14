@@ -14,11 +14,11 @@ x install mitmproxy
 
 ## Code insight
 
-Total: **120,934** lines of code across **846** files in the top 5 languages.
+Total: **120,948** lines of code across **846** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 75,527 | 2,464 | 13,207 | 589 |
+| Python | 75,541 | 2,464 | 13,210 | 589 |
 | Json | 19,654 | 0 | 2 | 16 |
 | Tsx | 12,066 | 290 | 1,452 | 148 |
 | TypeScript | 4,390 | 127 | 411 | 65 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v12.3.1` (2026-10-25)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-14
 
 ## Popularity
 
-- **Stars**: 47,600 · **Forks**: 5,103 · **Open issues**: 3,716 · **Contributors**: 571
+- **Stars**: 47,623 · **Forks**: 5,105 · **Open issues**: 3,716 · **Contributors**: 572
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 2929 · **Open PRs**: 221 · **Closed issues**: 3343 · **Open issues**: 373 · **Commits**: 11312
+- **Releases**: 83 · **Merged PRs**: 2930 · **Open PRs**: 221 · **Closed issues**: 3344 · **Open issues**: 372 · **Commits**: 11313
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 13 | 58 | 0 | 9 | 15 |
-| last60d | 2026-10-14 | 2 | 55 | 109 | 4 | 14 | 73 |
-| 90d | 2026-09-14 | 2 | 71 | 124 | 7 | 15 | 124 |
-| last180d | 2026-06-16 | 2 | 130 | 162 | 23 | 24 | 205 |
-| 360d | 2025-12-18 | 4 | 221 | 189 | 56 | 47 | 374 |
-| last720d | 2024-12-23 | 14 | 458 | 202 | 189 | 104 | 510 |
+| 30d | 2026-11-14 | 0 | 12 | 54 | 0 | 9 | 17 |
+| last60d | 2026-10-15 | 2 | 56 | 109 | 4 | 14 | 75 |
+| 90d | 2026-09-15 | 2 | 72 | 124 | 7 | 15 | 126 |
+| last180d | 2026-06-17 | 2 | 130 | 161 | 23 | 24 | 207 |
+| 360d | 2025-12-19 | 4 | 222 | 189 | 55 | 47 | 376 |
+| last720d | 2024-12-24 | 14 | 459 | 202 | 189 | 103 | 511 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mitmproxy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:44:28Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T14:35:40Z._
