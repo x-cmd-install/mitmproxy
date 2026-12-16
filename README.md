@@ -14,7 +14,7 @@ x install mitmproxy
 
 ## Code insight
 
-Total: **120,986** lines of code across **846** files in the top 5 languages.
+Total: **120,984** lines of code across **846** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v12.3.1` (2026-10-25)
-- **Last commit**: 2026-12-14
+- **Latest**: `v12.3.2` (2026-12-15)
+- **Last commit**: 2026-12-15
 
 ## Popularity
 
-- **Stars**: 47,673 · **Forks**: 5,110 · **Open issues**: 3,717 · **Contributors**: 573
+- **Stars**: 47,692 · **Forks**: 5,115 · **Open issues**: 3,719 · **Contributors**: 573
 
 ## Totals (cumulative)
 
-- **Releases**: 83 · **Merged PRs**: 2931 · **Open PRs**: 219 · **Closed issues**: 3346 · **Open issues**: 371 · **Commits**: 11314
+- **Releases**: 84 · **Merged PRs**: 2932 · **Open PRs**: 222 · **Closed issues**: 3347 · **Open issues**: 372 · **Commits**: 11318
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 13 | 52 | 1 | 9 | 19 |
-| last60d | 2026-10-16 | 2 | 57 | 106 | 5 | 14 | 77 |
-| 90d | 2026-09-16 | 2 | 73 | 121 | 8 | 15 | 128 |
-| last180d | 2026-06-18 | 2 | 131 | 159 | 24 | 24 | 209 |
-| 360d | 2025-12-20 | 4 | 222 | 187 | 56 | 47 | 378 |
-| last720d | 2024-12-25 | 14 | 460 | 200 | 189 | 103 | 512 |
+| 30d | 2026-11-16 | 1 | 14 | 54 | 2 | 8 | 22 |
+| last60d | 2026-10-17 | 3 | 57 | 108 | 5 | 14 | 80 |
+| 90d | 2026-09-17 | 3 | 74 | 124 | 9 | 16 | 131 |
+| last180d | 2026-06-19 | 3 | 132 | 162 | 25 | 25 | 212 |
+| 360d | 2025-12-21 | 5 | 223 | 190 | 57 | 48 | 381 |
+| last720d | 2024-12-26 | 15 | 461 | 203 | 190 | 104 | 516 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mitmproxy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:46:55Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:54:36Z._
