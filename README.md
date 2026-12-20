@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,757 · **Forks**: 5,127 · **Open issues**: 3,721 · **Contributors**: 575
+- **Stars**: 47,782 · **Forks**: 5,130 · **Open issues**: 3,721 · **Contributors**: 575
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 2934 · **Open PRs**: 226 · **Closed issues**: 3347 · **Open issues**: 374 · **Commits**: 11320
+- **Releases**: 84 · **Merged PRs**: 2934 · **Open PRs**: 228 · **Closed issues**: 3347 · **Open issues**: 374 · **Commits**: 11320
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 14 | 52 | 1 | 5 | 25 |
-| last60d | 2026-10-20 | 3 | 56 | 111 | 4 | 16 | 83 |
-| 90d | 2026-09-20 | 3 | 76 | 126 | 9 | 18 | 134 |
-| last180d | 2026-06-22 | 3 | 133 | 165 | 25 | 26 | 215 |
-| 360d | 2025-12-24 | 5 | 225 | 194 | 57 | 50 | 384 |
-| last720d | 2024-12-29 | 15 | 460 | 207 | 188 | 103 | 517 |
+| 30d | 2026-11-20 | 1 | 14 | 51 | 1 | 5 | 23 |
+| last60d | 2026-10-21 | 3 | 54 | 112 | 4 | 16 | 59 |
+| 90d | 2026-09-21 | 3 | 76 | 128 | 9 | 18 | 123 |
+| last180d | 2026-06-23 | 3 | 133 | 167 | 25 | 26 | 213 |
+| 360d | 2025-12-25 | 5 | 225 | 196 | 57 | 50 | 384 |
+| last720d | 2024-12-30 | 15 | 460 | 209 | 188 | 103 | 516 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for mitmproxy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T05:23:32Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:13:14Z._
