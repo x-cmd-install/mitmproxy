@@ -1,3 +1,14 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: mitmproxy
+  binname: mitmproxy
+  visiblename: mitmproxy
+  version: 12.3.1
+  origversion: 12.3.1-3
+  status: outdated
+  summary: SSL-capable man-in-the-middle HTTP proxy
+  licenses:
+    - MIT
 - repo: alpine_3_25
   subrepo: community
   srcname: mitmproxy
@@ -68,7 +79,7 @@
   binname: mitmproxy
   visiblename: mitmproxy
   version: 12.3.2
-  origversion: 12.3.2-1
+  origversion: 12.3.2-2
   status: newest
   summary: SSL-capable man-in-the-middle HTTP proxy
   licenses:
@@ -91,7 +102,7 @@
   binname: mitmproxy
   visiblename: mitmproxy
   version: 12.3.1
-  origversion: 12.3.1-1
+  origversion: 12.3.1-3
   status: outdated
   summary: SSL-capable man-in-the-middle HTTP proxy
   licenses:
@@ -99,9 +110,9 @@
 - repo: chocolatey
   binname: mitmproxy
   visiblename: mitmproxy
-  version: 12.3.1
+  version: 12.3.2
   origversion: null
-  status: outdated
+  status: newest
   summary: A free and open source interactive HTTPS proxy
 - repo: freebsd
   srcname: www/mitmproxy
@@ -154,6 +165,17 @@
     - MIT
   categories:
     - net-proxy
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: mitmproxy
+  binname: mitmproxy
+  visiblename: mitmproxy
+  version: 12.3.2
+  origversion: 12.3.2-2
+  status: newest
+  summary: SSL-capable man-in-the-middle HTTP proxy
+  licenses:
+    - MIT
 - repo: gentoo
   srcname: net-proxy/mitmproxy
   visiblename: net-proxy/mitmproxy
@@ -189,15 +211,6 @@
     - sophie@kali.org
   categories:
     - net
-- repo: scoop
-  subrepo: extras
-  binname: mitmproxy
-  visiblename: mitmproxy
-  version: 12.3.2
-  origversion: null
-  status: newest
-  licenses:
-    - MIT
 - repo: liguros_develop
   srcname: net-proxy/mitmproxy
   visiblename: net-proxy/mitmproxy
@@ -256,36 +269,14 @@
   binname: mitmproxy
   visiblename: mitmproxy
   version: 12.3.1
-  origversion: 12.3.1-1
-  status: outdated
-  summary: SSL-capable man-in-the-middle HTTP proxy
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: mitmproxy
-  binname: mitmproxy
-  visiblename: mitmproxy
-  version: 12.3.1
   origversion: 12.3.1-3
   status: outdated
   summary: SSL-capable man-in-the-middle HTTP proxy
   licenses:
     - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: mitmproxy
-  binname: mitmproxy
-  visiblename: mitmproxy
-  version: 12.3.2
-  origversion: 12.3.2-1
-  status: newest
-  summary: SSL-capable man-in-the-middle HTTP proxy
-  licenses:
-    - MIT
 - repo: nix_stable_25_11
-  srcname: mitmproxy
-  visiblename: mitmproxy
+  srcname: python312Packages.mitmproxy
+  visiblename: python3.12-mitmproxy
   version: 12.2.2
   origversion: null
   status: outdated
@@ -294,6 +285,8 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - MIT
+  categories:
+    - python312Packages
 - repo: nix_stable_25_11
   srcname: python313Packages.mitmproxy
   visiblename: python3.13-mitmproxy
@@ -308,8 +301,8 @@
   categories:
     - python313Packages
 - repo: nix_stable_25_11
-  srcname: python312Packages.mitmproxy
-  visiblename: python3.12-mitmproxy
+  srcname: mitmproxy
+  visiblename: mitmproxy
   version: 12.2.2
   origversion: null
   status: outdated
@@ -318,8 +311,6 @@
     - sandro.jaeckel@gmail.com
   licenses:
     - MIT
-  categories:
-    - python312Packages
 - repo: nix_stable_26_05
   srcname: python313Packages.mitmproxy
   visiblename: mitmproxy
@@ -334,17 +325,6 @@
   categories:
     - python313Packages
 - repo: nix_stable_26_05
-  srcname: mitmproxy
-  visiblename: mitmproxy
-  version: 12.2.3
-  origversion: null
-  status: outdated
-  summary: Man-in-the-middle proxy
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_26_05
   srcname: python314Packages.mitmproxy
   visiblename: mitmproxy
   version: 12.2.3
@@ -357,6 +337,17 @@
     - MIT
   categories:
     - python314Packages
+- repo: nix_stable_26_05
+  srcname: mitmproxy
+  visiblename: mitmproxy
+  version: 12.2.3
+  origversion: null
+  status: outdated
+  summary: Man-in-the-middle proxy
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
 - repo: nix_stable_26_11
   srcname: python313Packages.mitmproxy
   visiblename: mitmproxy
@@ -372,7 +363,7 @@
   categories:
     - python313Packages
 - repo: nix_stable_26_11
-  srcname: mitmproxy
+  srcname: python314Packages.mitmproxy
   visiblename: mitmproxy
   version: 12.3.1
   origversion: null
@@ -383,8 +374,10 @@
     - misaka13514@gmail.com
   licenses:
     - MIT
+  categories:
+    - python314Packages
 - repo: nix_stable_26_11
-  srcname: python314Packages.mitmproxy
+  srcname: mitmproxy
   visiblename: mitmproxy
   version: 12.3.1
   origversion: null
@@ -395,22 +388,6 @@
     - misaka13514@gmail.com
   licenses:
     - MIT
-  categories:
-    - python314Packages
-- repo: nix_unstable
-  srcname: python314Packages.mitmproxy
-  visiblename: mitmproxy
-  version: 12.3.1
-  origversion: null
-  status: outdated
-  summary: Man-in-the-middle proxy
-  maintainers:
-    - sandro.jaeckel@gmail.com
-    - misaka13514@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python314Packages
 - repo: nix_unstable
   srcname: mitmproxy
   visiblename: mitmproxy
@@ -423,6 +400,20 @@
     - misaka13514@gmail.com
   licenses:
     - MIT
+- repo: nix_unstable
+  srcname: python314Packages.mitmproxy
+  visiblename: mitmproxy
+  version: 12.3.1
+  origversion: null
+  status: outdated
+  summary: Man-in-the-middle proxy
+  maintainers:
+    - sandro.jaeckel@gmail.com
+    - misaka13514@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python314Packages
 - repo: nix_unstable
   srcname: python313Packages.mitmproxy
   visiblename: mitmproxy
@@ -484,12 +475,21 @@
   origversion: null
   status: newest
   summary: An interactive, SSL/TLS-capable intercepting proxy for HTTP/1, HTTP/2, and WebSockets.
+- repo: scoop
+  subrepo: extras
+  binname: mitmproxy
+  visiblename: mitmproxy
+  version: 12.3.2
+  origversion: null
+  status: newest
+  licenses:
+    - MIT
 - repo: t2
   srcname: mitmproxy
   visiblename: mitmproxy
-  version: 12.3.1
+  version: 12.3.2
   origversion: null
-  status: outdated
+  status: newest
   summary: Interactive TLS-capable intercepting HTTP proxy
   maintainers:
     - rene@exactco.de
@@ -506,10 +506,10 @@
   summary: free and open source interactive HTTPS proxy
   licenses:
     - MIT License
-- repo: nix_stable_24_05
+- repo: nix_stable_25_05
   srcname: mitmproxy
   visiblename: mitmproxy
-  version: 10.3.0
+  version: 12.1.1
   origversion: null
   status: outdated
   summary: Man-in-the-middle proxy
@@ -518,6 +518,20 @@
   licenses:
     - MIT
   vulnerable: true
+- repo: ubuntu_14_04
+  subrepo: trusty/universe
+  srcname: mitmproxy
+  binnames:
+    - mitmproxy
+  visiblename: mitmproxy
+  version: 0.9.2
+  origversion: 0.9.2-2
+  status: outdated
+  maintainers:
+    - seb@debian.org
+  categories:
+    - universe/net
+  vulnerable: true
 - repo: alpine_3_21
   subrepo: community
   srcname: mitmproxy
@@ -545,21 +559,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-  vulnerable: true
-- repo: deepin_25
-  subrepo: community
-  srcname: mitmproxy
-  binnames:
-    - mitmproxy
-  visiblename: mitmproxy
-  version: 8.1.1
-  origversion: 8.1.1-2
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - andrewsh@debian.org
-  categories:
-    - net
   vulnerable: true
 - repo: alpine_3_22
   subrepo: community
@@ -644,21 +643,6 @@
     - michal@polanski.me
   licenses:
     - MIT
-  vulnerable: true
-- repo: raspbian_testing
-  subrepo: main
-  srcname: mitmproxy
-  binnames:
-    - mitmproxy
-  visiblename: mitmproxy
-  version: 8.1.1
-  origversion: 8.1.1-5
-  status: outdated
-  maintainers:
-    - team+python@tracker.debian.org
-    - andrewsh@debian.org
-  categories:
-    - net
   vulnerable: true
 - repo: apertis_v2024
   subrepo: v2024/development
@@ -747,6 +731,21 @@
   categories:
     - net
   vulnerable: true
+- repo: deepin_25
+  subrepo: community
+  srcname: mitmproxy
+  binnames:
+    - mitmproxy
+  visiblename: mitmproxy
+  version: 8.1.1
+  origversion: 8.1.1-2
+  status: outdated
+  maintainers:
+    - team+python@tracker.debian.org
+    - andrewsh@debian.org
+  categories:
+    - net
+  vulnerable: true
 - repo: devuan_4_0
   subrepo: chimaera/main
   srcname: mitmproxy
@@ -777,6 +776,20 @@
     - andrewsh@debian.org
   categories:
     - net
+  vulnerable: true
+- repo: nix_stable_25_05
+  srcname: python313Packages.mitmproxy
+  visiblename: python3.13-mitmproxy
+  version: 12.1.1
+  origversion: null
+  status: outdated
+  summary: Man-in-the-middle proxy
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python313Packages
   vulnerable: true
 - repo: liguros_stable
   srcname: net-proxy/mitmproxy
@@ -852,6 +865,36 @@
   categories:
     - python
   vulnerable: true
+- repo: nix_stable_25_05
+  srcname: python312Packages.mitmproxy
+  visiblename: python3.12-mitmproxy
+  version: 12.1.1
+  origversion: null
+  status: outdated
+  summary: Man-in-the-middle proxy
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
+  categories:
+    - python312Packages
+  vulnerable: true
+- repo: macports
+  srcname: python/py-mitmproxy
+  binname: py311-mitmproxy
+  visiblename: py311-mitmproxy
+  version: 11.0.2
+  origversion: null
+  status: outdated
+  summary: SSL/TLS-capable man-in-the-middle proxy for HTTP and Websockets
+  maintainers:
+    - petr@macports
+    - petrrr@github
+  licenses:
+    - MIT
+  categories:
+    - python
+  vulnerable: true
 - repo: macports
   srcname: python/py-mitmproxy
   binname: py312-mitmproxy
@@ -872,22 +915,6 @@
   srcname: python/py-mitmproxy
   binname: py313-mitmproxy
   visiblename: py313-mitmproxy
-  version: 11.0.2
-  origversion: null
-  status: outdated
-  summary: SSL/TLS-capable man-in-the-middle proxy for HTTP and Websockets
-  maintainers:
-    - petr@macports
-    - petrrr@github
-  licenses:
-    - MIT
-  categories:
-    - python
-  vulnerable: true
-- repo: macports
-  srcname: python/py-mitmproxy
-  binname: py311-mitmproxy
-  visiblename: py311-mitmproxy
   version: 11.0.2
   origversion: null
   status: outdated
@@ -931,6 +958,18 @@
     - Security
   vulnerable: true
 - repo: nix_stable_24_05
+  srcname: mitmproxy
+  visiblename: mitmproxy
+  version: 10.3.0
+  origversion: null
+  status: outdated
+  summary: Man-in-the-middle proxy
+  maintainers:
+    - sandro.jaeckel@gmail.com
+  licenses:
+    - MIT
+  vulnerable: true
+- repo: nix_stable_24_05
   srcname: python311Packages.mitmproxy
   visiblename: python3.11-mitmproxy
   version: 10.3.0
@@ -997,46 +1036,6 @@
     - MIT
   categories:
     - python311Packages
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: mitmproxy
-  visiblename: mitmproxy
-  version: 12.1.1
-  origversion: null
-  status: outdated
-  summary: Man-in-the-middle proxy
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: python312Packages.mitmproxy
-  visiblename: python3.12-mitmproxy
-  version: 12.1.1
-  origversion: null
-  status: outdated
-  summary: Man-in-the-middle proxy
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python312Packages
-  vulnerable: true
-- repo: nix_stable_25_05
-  srcname: python313Packages.mitmproxy
-  visiblename: python3.13-mitmproxy
-  version: 12.1.1
-  origversion: null
-  status: outdated
-  summary: Man-in-the-middle proxy
-  maintainers:
-    - sandro.jaeckel@gmail.com
-  licenses:
-    - MIT
-  categories:
-    - python313Packages
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: main/oss
@@ -1081,7 +1080,7 @@
     - net
   vulnerable: true
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: mitmproxy
   binnames:
     - mitmproxy
@@ -1096,7 +1095,7 @@
     - net
   vulnerable: true
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: mitmproxy
   binnames:
     - mitmproxy
@@ -1182,19 +1181,20 @@
   categories:
     - net
   vulnerable: true
-- repo: ubuntu_14_04
-  subrepo: trusty/universe
+- repo: raspbian_testing
+  subrepo: main
   srcname: mitmproxy
   binnames:
     - mitmproxy
   visiblename: mitmproxy
-  version: 0.9.2
-  origversion: 0.9.2-2
+  version: 8.1.1
+  origversion: 8.1.1-5
   status: outdated
   maintainers:
-    - seb@debian.org
+    - team+python@tracker.debian.org
+    - andrewsh@debian.org
   categories:
-    - universe/net
+    - net
   vulnerable: true
 - repo: ubuntu_16_04
   subrepo: xenial/universe
