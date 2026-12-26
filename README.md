@@ -47,22 +47,38 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 47,996 · **Forks**: 5,195 · **Open issues**: 3,723 · **Contributors**: 575
+- **Stars**: 48,087 · **Forks**: 5,214 · **Open issues**: 3,724 · **Contributors**: 575
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 2934 · **Open PRs**: 244 · **Closed issues**: 3347 · **Open issues**: 376 · **Commits**: 11320
+- **Releases**: 84 · **Merged PRs**: 2934 · **Open PRs**: 251 · **Closed issues**: 3347 · **Open issues**: 377 · **Commits**: 11320
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 13 | 63 | 1 | 7 | 23 |
-| last60d | 2026-10-25 | 2 | 42 | 122 | 2 | 18 | 59 |
-| 90d | 2026-09-25 | 3 | 74 | 144 | 8 | 19 | 123 |
-| last180d | 2026-06-27 | 3 | 133 | 182 | 23 | 27 | 213 |
-| 360d | 2025-12-29 | 5 | 225 | 211 | 56 | 52 | 384 |
-| last720d | 2025-01-03 | 15 | 450 | 225 | 188 | 105 | 506 |
+| 30d | 2026-11-26 | 1 | 13 | 67 | 1 | 8 | 23 |
+| last60d | 2026-10-27 | 1 | 41 | 127 | 2 | 19 | 59 |
+| 90d | 2026-09-27 | 3 | 73 | 151 | 8 | 20 | 123 |
+| last180d | 2026-06-29 | 3 | 132 | 189 | 23 | 28 | 213 |
+| 360d | 2025-12-31 | 5 | 225 | 217 | 55 | 52 | 384 |
+| last720d | 2025-01-05 | 15 | 450 | 231 | 188 | 106 | 506 |
+
+## Distribution status
+
+Reported by **101** distros on [repology.org](https://repology.org/project/mitmproxy). **13** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `8.1.1` | ⚠️ outdated |
+| Debian 14 | `8.1.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `8.1.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `8.1.1` | ⚠️ outdated |
+| Arch | `12.3.2` | ✅ latest |
+| Nix unstable | `12.3.2` | ✅ latest |
+| Void | `11.1.3` | ⚠️ outdated |
+| Alpine edge | `12.3.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `12.2.3` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +89,4 @@ Install metadata for mitmproxy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:18:08Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:06:12Z._
