@@ -43,11 +43,11 @@
   "body": "Changes: See [CHANGELOG.md](https://github.com/mitmproxy/mitmproxy/blob/main/CHANGELOG.md).\n\nYou can find the latest release packages at https://mitmproxy.org/downloads/.\n",
   "reactions": {
     "url": "https://api.github.com/repos/mitmproxy/mitmproxy/releases/484037068/reactions",
-    "total_count": 5,
+    "total_count": 6,
     "+1": 0,
     "-1": 0,
     "laugh": 0,
-    "hooray": 5,
+    "hooray": 6,
     "confused": 0,
     "heart": 0,
     "rocket": 0,
