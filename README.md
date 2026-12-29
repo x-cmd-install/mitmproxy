@@ -14,11 +14,11 @@ x install mitmproxy
 
 ## Code insight
 
-Total: **121,064** lines of code across **847** files in the top 5 languages.
+Total: **121,084** lines of code across **847** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 75,621 | 2,471 | 13,228 | 590 |
+| Python | 75,641 | 2,474 | 13,235 | 590 |
 | Json | 19,654 | 0 | 2 | 16 |
 | Tsx | 12,104 | 290 | 1,456 | 148 |
 | TypeScript | 4,390 | 127 | 411 | 65 |
@@ -43,26 +43,42 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v12.3.2` (2026-12-15)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-28
 
 ## Popularity
 
-- **Stars**: 48,154 · **Forks**: 5,229 · **Open issues**: 3,727 · **Contributors**: 580
+- **Stars**: 48,178 · **Forks**: 5,238 · **Open issues**: 3,727 · **Contributors**: 581
 
 ## Totals (cumulative)
 
-- **Releases**: 84 · **Merged PRs**: 2939 · **Open PRs**: 256 · **Closed issues**: 3351 · **Open issues**: 376 · **Commits**: 11325
+- **Releases**: 84 · **Merged PRs**: 2941 · **Open PRs**: 259 · **Closed issues**: 3351 · **Open issues**: 376 · **Commits**: 11327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 18 | 70 | 4 | 8 | 31 |
-| last60d | 2026-10-29 | 1 | 45 | 128 | 5 | 18 | 65 |
-| 90d | 2026-09-29 | 3 | 78 | 153 | 11 | 20 | 112 |
-| last180d | 2026-07-01 | 3 | 128 | 193 | 25 | 28 | 211 |
-| 360d | 2026-01-02 | 5 | 224 | 222 | 58 | 52 | 372 |
-| last720d | 2025-01-07 | 15 | 446 | 236 | 187 | 106 | 503 |
+| 30d | 2026-11-29 | 1 | 20 | 70 | 4 | 8 | 36 |
+| last60d | 2026-10-30 | 1 | 46 | 131 | 5 | 18 | 70 |
+| 90d | 2026-09-30 | 3 | 79 | 155 | 11 | 20 | 117 |
+| last180d | 2026-07-02 | 3 | 130 | 196 | 25 | 28 | 216 |
+| 360d | 2026-01-03 | 5 | 226 | 225 | 58 | 52 | 377 |
+| last720d | 2025-01-08 | 15 | 447 | 239 | 187 | 106 | 503 |
+
+## Distribution status
+
+Reported by **101** distros on [repology.org](https://repology.org/project/mitmproxy). **13** are ✅ on the latest upstream release, **78** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `8.1.1` | ⚠️ outdated |
+| Debian 14 | `8.1.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `8.1.1` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `8.1.1` | ⚠️ outdated |
+| Arch | `12.3.2` | ✅ latest |
+| Nix unstable | `12.3.2` | ✅ latest |
+| Void | `11.1.3` | ⚠️ outdated |
+| Alpine edge | `12.3.1` | ⚠️ outdated |
+| openSUSE Tumbleweed | `12.2.3` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +89,4 @@ Install metadata for mitmproxy lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:51:04Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:18:35Z._
