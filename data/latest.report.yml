@@ -2,28 +2,28 @@ about:
   description: "An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers."
   license: MIT
   homepage: https://mitmproxy.org
-  head: abf5ac4
+  head: 6bcc80a
   archived: false
   latestVersion: "v12.3.2"
   latestRelease: "v12.3.2"
   latestPrerelease: "v3.0.0rc2"
-  collectedAt: 2027-01-01T07:06:54Z
+  collectedAt: 2027-01-02T06:38:06Z
 timeline:
   created: 2010-02-16
-  lastCommit: 2026-12-31
+  lastCommit: 2027-01-01
   lastVersion: 2026-12-15
   lastRelease: 2026-12-15
   lastPrerelease: 2018-01-07
 popularity:
-  star: 48246
+  star: 48347
   watcher: 631
-  fork: 5260
+  fork: 5274
   release: 84
-  contributor: 582
-  pullRequest: 3919
+  contributor: 584
+  pullRequest: 3934
   issue: 3739
 language:
-  Python: 2835731
+  Python: 2836685
   TypeScript: 599178
   Less: 55048
   JavaScript: 27623
@@ -33,71 +33,71 @@ language:
   Shell: 3555
   Dockerfile: 698
   PowerShell: 452
-totalBytes: 3541819
+totalBytes: 3542773
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 1
-    mergedPR: 18
-    openPR: 85
-    closedIssue: 3
-    openIssue: 20
-    commit: 43
+    mergedPR: 27
+    openPR: 91
+    closedIssue: 4
+    openIssue: 19
+    commit: 55
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 1
-    mergedPR: 43
-    openPR: 143
-    closedIssue: 5
-    openIssue: 30
-    commit: 77
+    mergedPR: 52
+    openPR: 146
+    closedIssue: 6
+    openIssue: 29
+    commit: 89
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 3
-    mergedPR: 71
-    openPR: 176
-    closedIssue: 10
-    openIssue: 32
-    commit: 124
+    mergedPR: 78
+    openPR: 180
+    closedIssue: 11
+    openIssue: 31
+    commit: 136
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 3
-    mergedPR: 131
-    openPR: 218
-    closedIssue: 24
-    openIssue: 40
-    commit: 223
+    mergedPR: 139
+    openPR: 222
+    closedIssue: 25
+    openIssue: 39
+    commit: 235
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 5
-    mergedPR: 227
-    openPR: 246
-    closedIssue: 58
-    openIssue: 64
-    commit: 384
+    mergedPR: 236
+    openPR: 250
+    closedIssue: 59
+    openIssue: 63
+    commit: 396
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 15
-    mergedPR: 446
-    openPR: 261
+    mergedPR: 455
+    openPR: 265
     closedIssue: 185
-    openIssue: 118
-    commit: 502
+    openIssue: 117
+    commit: 511
 total:
   release: 84
-  mergedPR: 2942
-  openPR: 281
-  closedIssue: 3351
-  openIssue: 388
-  commit: 11330
+  mergedPR: 2951
+  openPR: 285
+  closedIssue: 3352
+  openIssue: 387
+  commit: 11339
 ---
 path: /home/runner/.x-repo/github.com/mitmproxy/mitmproxy
-collectedAt: 2027-01-01T07:07:02Z
+collectedAt: 2027-01-02T06:38:12Z
 loc:
   Python:
-    code: 75675
+    code: 75695
     comments: 2478
-    blanks: 13245
+    blanks: 13254
     files: 590
   Json:
     code: 19654
@@ -201,7 +201,7 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 4611
+    comments: 4615
     blanks: 1330
     files: 81
   Text:
@@ -210,9 +210,9 @@ loc:
     blanks: 1
     files: 2
 total:
-  code: 121283
-  comments: 7845
-  blanks: 17174
+  code: 121303
+  comments: 7849
+  blanks: 17183
   files: 1039
 ---
 date: "2026-12-28"
